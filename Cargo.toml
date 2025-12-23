@@ -1,0 +1,8 @@
+[package]
+name = "vulkan"
+version = "0.1.0"
+authors = ["Liam Lawrence <lmail@liaml.com>"]
+edition = "2024"
+
+[dependencies]
+
